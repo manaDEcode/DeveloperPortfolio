@@ -1,6 +1,12 @@
+
+
+
+
+
+
 # DeveloperPortfolio
 
-Beginner Developer Ecosystem Portfolio by Mana Singh, <University>, <Batch>.
+Beginner Developer Ecosystem Portfolio by Mana Singh, <KR MANGALAM UNIVERSITY>, <BCA AI AND DS>.
 
 ## Sections
 - [Linux](Linux/) - system profile and command outputs
@@ -16,5 +22,8 @@ Beginner Developer Ecosystem Portfolio by Mana Singh, <University>, <Batch>.
 ## Screenshots
 ![Backup demo](Screenshots/backup_demo.png)
 ![GitHub profile](Screenshots/github_profile.png)
-![LinkedIn profile](Screenshots/linkedin_profile.png
-# DeveloperPortfolio
+![LinkedIn profile](Screenshots/linkedin_profile.png)
+
+
+
+
