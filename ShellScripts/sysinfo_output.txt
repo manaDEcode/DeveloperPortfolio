@@ -1,0 +1,17 @@
+==============================================
+ Mana Singh | 2601201034 | Mon Nov 30 15:17:15 UTC 2026
+==============================================
+
+--- CPU ---
+Model: Intel(R) Core(TM) 5 120U
+Cores: 12
+
+--- Memory ---
+Total: 7.6Gi   Used: 532Mi
+
+--- Top 3 Processes by CPU ---
+/usr/lib/systemd/systemd-udevd (CPU: 0.0%)
+/sbin/init (CPU: 0.0%)
+/init (CPU: 0.0%)
+
+Report generated successfully.
