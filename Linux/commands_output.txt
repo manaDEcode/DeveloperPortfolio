@@ -1,0 +1,54 @@
+total 84
+drwxr-x--- 12 mana mana  4096 Nov 30 14:58 .
+drwxr-xr-x  3 root root  4096 Oct  6 15:08 ..
+-rw-------  1 mana mana 11673 Nov 13 05:12 .bash_history
+-rw-r--r--  1 mana mana   220 Oct  6 15:08 .bash_logout
+-rw-r--r--  1 mana mana  3771 Oct  6 15:08 .bashrc
+drwxr-x---  4 mana mana  4096 Oct  6 15:11 .cache
+drwxr-x---  6 mana mana  4096 Nov 30 14:39 .config
+-rw-r--r--  1 mana mana   269 Nov 30 14:48 .gitconfig
+drwxr-xr-x  2 mana mana  4096 Oct  6 15:11 .landscape
+-rw-------  1 mana mana    20 Nov 30 14:58 .lesshst
+drwx------  3 mana mana  4096 Nov  9 16:08 .local
+-rw-r--r--  1 mana mana     0 Nov 30 14:22 .motd_shown
+-rw-r--r--  1 mana mana   807 Oct  6 15:08 .profile
+-rw-------  1 mana mana  1612 Nov 12 10:17 .viminfo
+drwxr-xr-x  8 mana mana  4096 Nov 30 15:06 DeveloperPortfolio
+drwxr-xr-x  7 mana mana  4096 Nov 12 17:20 Downloads
+drwxr-xr-x  2 mana mana  4096 Nov 12 17:07 cse103_backups
+drwxr-xr-x  4 mana mana  4096 Nov 12 16:47 cse103_lab
+drwxr-xr-x  2 mana mana  4096 Oct  6 15:19 my_test
+drwxr-xr-x  2 mana mana  4096 Oct  6 15:13 practice_folder
+USER         PID %CPU %MEM    VSZ   RSS TTY      STAT START   TIME COMMAND
+root           1  0.0  0.1  24224 15496 ?        Ss   14:22   0:00 /sbin/init
+root           2  0.0  0.0   3820  2528 hvc0     Sl+  14:22   0:00 /init
+root           3  0.0  0.0   3680  2220 hvc0     S+   14:22   0:00 init-watcher
+root           7  0.0  0.0   3820  2296 hvc0     Sl+  14:22   0:00 plan9 --control-socket 7 --log-level 4 --server-fd 8 --pipe-fd 10 --log-truncate
+root          47  0.0  0.3  58868 24216 ?        S<s  14:22   0:00 /usr/lib/systemd/systemd-journald
+systemd+      79  0.0  0.1  22416 14532 ?        Ss   14:22   0:00 /usr/lib/systemd/systemd-resolved
+root          86  0.0  0.1  34820 12052 ?        Ss   14:22   0:00 /usr/lib/systemd/systemd-udevd
+root         126  0.0  0.0   2888  1948 ?        Ss   14:22   0:00 /bin/sh /usr/lib/systemd/scripts/chronyd-starter.sh -n -F 1
+root         133  0.0  0.0   4472  3156 ?        Ss   14:22   0:00 /usr/sbin/cron -f -P
+Filesystem      Size  Used Avail Use% Mounted on
+none            3.9G     0  3.9G   0% /usr/lib/modules/6.18.58.1-microsoft-standard-WSL2
+/dev/sdb         97M   97M     0 100% /usr/src/linux-headers-6.18.58.1-microsoft-standard-WSL2
+none            3.9G  4.0K  3.9G   1% /mnt/wsl
+drivers         476G   74G  403G  16% /usr/lib/wsl/drivers
+/dev/sdd       1007G  1.7G  954G   1% /
+none            3.9G   40K  3.9G   1% /mnt/wslg
+none            3.9G     0  3.9G   0% /usr/lib/wsl/lib
+rootfs          3.9G  3.4M  3.8G   1% /init
+none            3.9G  540K  3.9G   1% /run
+none            3.9G     0  3.9G   0% /run/lock
+none            3.9G     0  3.9G   0% /run/shm
+none            3.9G   80K  3.9G   1% /mnt/wslg/versions.txt
+none            3.9G   80K  3.9G   1% /mnt/wslg/doc
+C:\             476G   74G  403G  16% /mnt/c
+none            1.0M     0  1.0M   0% /run/credentials/systemd-journald.service
+tmpfs           3.9G     0  3.9G   0% /tmp
+none            1.0M     0  1.0M   0% /run/credentials/systemd-resolved.service
+none            1.0M     0  1.0M   0% /run/credentials/getty@tty1.service
+tmpfs           780M   12K  780M   1% /run/user/1000
+               total        used        free      shared  buff/cache   available
+Mem:           7.6Gi       531Mi       6.8Gi       4.1Mi       473Mi       7.1Gi
+Swap:          2.0Gi          0B       2.0Gi
